@@ -1,0 +1,48 @@
+{% extends  "base.html" %}
+{% block body %}
+    <main>
+        <section class="games_section">
+            <div class="gemes_section_content">
+                <div class="games_heading">
+                    <h1>Mind relaxing games</h1>
+                </div>
+                <div class="hr"></div>
+                <div class="games_cards">
+
+                    <div class="gamecard">
+                        <a href="/flappyGame">
+                            <img src="/static/assets/games/flappy_logo.png" alt="">
+                        </a>
+                    </div>
+
+                    <div class="gamecard">
+                        <a href="/spaceGame">
+                            <img src="/static/assets/games/space_logo.jpg" alt="">
+                        </a>
+                    </div>
+
+                    <div class="gamecard">
+                        <a href="/snakeGame">
+                            <img src="/static/assets/games/snake_logo.jpg" alt="">
+                        </a>
+                    </div>
+
+
+                    <div class="gamecard">
+                        <a href="/memoryGame">
+                            <img src="/static/assets/games/memory_logo.jpg" alt="">
+                        </a>
+                    </div>
+
+                    <div class="gamecard">
+                        <a href="/mazeGame">
+                            <img src="/static/assets/games/maze_logo.png" alt="">
+                        </a>
+                    </div>
+                    
+
+                </div>
+            </div>
+        </section>
+    </main>
+{% endblock body %}

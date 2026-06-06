@@ -1,0 +1,27 @@
+{% extends  "base.html" %}
+
+{% block body %}
+    <main>
+        <div class="check_blog">
+            <div class="check_blog_content">
+                <h1>Check out our blog for more meditation, sleep, stress, and mental health resources.</h1>
+                <div class="check_blogs">
+                    <div class="check_blogs">
+                        {% for blog in blogs %}
+                            <a href="/blogViewPage/{{blog.id}}">
+                                <div class="check_blog_card">
+                                    <div class="blog_img">
+                                        <img src="{{blog.blog_img}}" alt="">
+                                    </div>
+                                    <span>{{blog.blog_title}}</span>
+                                    <p>{{blog.blog_short}}</p>
+                                </div>
+                            </a>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+{% endblock body %}

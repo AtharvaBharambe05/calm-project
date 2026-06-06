@@ -1,0 +1,39 @@
+{% extends  "base.html" %}
+{% block body %}
+
+    <main>
+        <section class="doctor_welcome_section">
+            <div class="doctor_welcome_content">
+                <div class="welcome_img">
+                    <img src="/static/assets/images/doctor1.png" alt="">
+                </div>
+                <div class="welcome_info">
+                    <h1>Welcome to Calm. Advance Health For Everyone, Every Day.</h1>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eos itaque, porro cumque dicta rem, hic magni, reiciendis dignissimos veniam reprehenderit provident error pariatur repudiandae eum quia unde iusto minima aspernatur.</p>
+                    <a href="">CHECK OUT</a>
+                </div>
+            </div>
+            <div class="experience_doctor">
+                <div class="experience_doctor_content">
+                    <i class="ri-nurse-line"></i>
+                    <h1><span>EXPERIENCED</span> DOCTORS</h1>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti, natus quasi quisquam nobis illum alias cupiditate! Adipisci sunt.</p>
+                    <div class="doctor_cards">
+                        {% for doctor in doctors %}
+                        <div class="doctor_card">
+                            <div class="doctor_img">
+                                <img src="{{doctor.doctor_img}}" alt="">
+                            </div>
+                            <h3 class="doctor_name">{{doctor.doctor_name}}</h3>
+                            <p>{{doctor.doctor_type}}</p>
+                            <a href="/doctorViewPage/{{doctor.id}}" class="contact">Contact</a>
+                        </div>
+                        {% endfor %}
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+{% endblock body %}

@@ -1,0 +1,30 @@
+{% extends  "base.html" %}
+
+{% block body %}
+
+    <main>
+        <section class="doctor_bref_section">
+            <div class="doctor_bref_content">
+                <div class="doctor_img">
+                    <img src="{{doctor.doctor_img}}"
+                        alt="">
+                </div>
+                <div class="doctor_info">
+                    <h1>DR. {{doctor.doctor_name}}</h1>
+                    <span>{{doctor.doctor_spec}} <br> (Clinic And Interventionl Cardiologist)</span>
+                    <p>{{doctor.doctor_desc}}</p>
+                    <a href="https://api.whatsapp.com/send?phone={{doctor.doctor_wp_no}}">GET APPOITEMENT</a>
+                </div>
+            </div>
+
+            <div class="doctor_location">
+                <h1>Location</h1>
+                <div class="location_map">
+                    {{doctor.doctor_loc|safe}}
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+{% endblock body %}

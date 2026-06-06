@@ -1,0 +1,125 @@
+
+
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/assets/css/style4.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet" />
+
+    {% block audipPlayerStyle %}{% endblock audipPlayerStyle %}
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="calm_logo">
+                <a href="/" class="logo"><img src="/static/assets//images/logo.png" alt=""></a>
+            </div>
+            <div class="menu_list active">
+                <ul>
+                    <li><a href="/yogaPage">Mind Yoga</a></li>
+                    <li><a href="/gamePage">Games</a></li>
+                    <li><a href="/blogsPage">Mindfulness Blog</a></li>
+                    <li><a href="/doctorPage">Physiotherapist</a></li>
+                    <li><a href="/musicPage">Music</a></li>
+                </ul>
+            </div>
+            <div class="try_calm_btn">
+                <i class="ri-menu-line toggle_btn"></i>
+                {% if user.is_authenticated %}
+                <a href="/loginPage" id="try_calm_btn_a">Enjoy Free</a>
+                {% else %}
+                <a href="/loginPage" id="try_calm_btn_a">Try Calm for Free</a>
+                {% endif %}
+            </div>
+        </nav>
+        <div class="menu_list2">
+            <ul>
+                <li><a href="/yogaPage">Mind Yoga</a></li>
+                <li><a href="/gamePage">Games</a></li>
+                <li><a href="/blogsPage">Mindfulness Blog</a></li>
+                <li><a href="/doctorPage">Physiotherapist</a></li>
+                <li><a href="/musicPage">Music</a></li>
+            </ul>
+        </div>
+    </header>
+
+    {% block body %}{% endblock body %}
+
+    <footer>
+        <div class="footer_content">
+            <div class="footer_menu">
+                <div class="footer_component">
+                    <p>Company</p>
+                    <ul>
+                        <li><a href="/aboutPage">About</a></li>
+                        <li><a href="">Careers</a></li>
+                        <li><a href="">Press</a></li>
+                        <li><a href="">Blog</a></li>
+                        <li><a href="">Meet our Instructor</a></li>
+                        <li><a href="">Calm Science</a></li>
+                    </ul>
+                </div>
+                <div class="footer_component">
+                    <p>Offers</p>
+                    <ul>
+                        <li><a href="">Buy a Gift</a></li>
+                        <li><a href="">Redeem a Gift</a></li>
+                        <li><a href="">Family Plan</a></li>
+                        <li><a href="">Calm Health</a></li>
+                        <li><a href="">Calm Business</a></li>
+                    </ul>
+                </div>
+                <div class="footer_component">
+                    <p>Help</p>
+                    <ul>
+                        <li><a href="">FAQ</a></li>
+                        <li><a href="/contactPage">Contact Us</a></li>
+                        <li><a href="">Terms</a></li>
+                        <li><a href="">Privacy Policy</a></li>
+                        <li><a href="">Meet our Instructor</a></li>
+                        <li><a href="">Calm Science</a></li>
+                    </ul>
+                </div>
+                <div class="footer_component social">
+                    <a href=""><i class="ri-facebook-fill"></i></a>
+                    <a href=""><i class="ri-instagram-line"></i></a>
+                    <a href=""><i class="ri-twitter-fill"></i></a>
+                </div>
+            </div>
+            <div class="footer_heaing">
+                <p>Copyright © 2024 Calm. All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        var toggle_btn = document.querySelector('.toggle_btn');
+        var menu_list2 = document.querySelector('.menu_list2');
+        toggle_btn.addEventListener('click', () => {
+            menu_list2.classList.toggle('active');
+        });
+
+    </script>
+    
+
+
+    <script>
+        window.addEventListener("scroll", function () {
+            var navbar = document.querySelector("nav");
+            var try_calm_btn_a = document.getElementById("try_calm_btn_a");
+
+            navbar.classList.toggle("sticky", window.scrollY > 0);
+            try_calm_btn_a.classList.toggle("scroll_bg", window.scrollY > 0);
+        });
+    </script>
+    <script src="/static/assets//js/index.js"></script>
+
+    {% block audioPlayerScript %}{% endblock audioPlayerScript %}
+</body>
+
+</html>

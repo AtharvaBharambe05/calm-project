@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block body %}
+    <main>
+        <section class="yoga_class_section">
+            <div class="yogo_sec_content">
+                <div class="yoga_class_content">
+                    <div class="yoga_class_vid" id="player">
+                        <iframe src="{{main_vid.yoga_vid}}}&rel=0"
+                            title="Calm video player" frameborder="0" rel="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    {% comment %} <div class="yoga_class_info">
+                        <h1>Yoga For Brain Power | 12-Minute Home Yoga Practice</h1>
+                        <div class="yoga_steps">
+                            <h3>Stpe 1</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur voluptate magnam
+                                nihil dicta, cum voluptatibus repellendus aut enim eligendi molestiae ipsa ipsam
+                                blanditiis facere natus sapiente, doloremque sunt! Sunt, tenetur?</p>
+                        </div>
+                        <div class="yoga_steps">
+                            <h3>Stpe 1</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur voluptate magnam
+                                nihil dicta, cum voluptatibus repellendus aut enim eligendi molestiae ipsa ipsam
+                                blanditiis facere natus sapiente, doloremque sunt! Sunt, tenetur?</p>
+                        </div>
+                        <div class="yoga_steps">
+                            <h3>Stpe 1</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur voluptate magnam
+                                nihil dicta, cum voluptatibus repellendus aut enim eligendi molestiae ipsa ipsam
+                                blanditiis facere natus sapiente, doloremque sunt! Sunt, tenetur?</p>
+                        </div>
+                    </div> {% endcomment %}
+                </div>
+                <div class="yoga_class_summary">
+
+                    {% for yoga_vid in yoga_vid %}
+                    <div class="card">
+                        <div class="vid_thmb">
+                            <a href="/yogaClassPage/{{yoga_vid.yoga_type.id}}/{{yoga_vid.id}}">
+                                <img src="{{yoga_vid.yoga_banner}}" alt="">
+                            </a>
+                        </div>
+                        <div class="vid_title">
+                            <p>{{yoga_vid.yoga_title}}</p>
+                            <span>{{yoga_vid.yoga_type}} yoga</span>
+                        </div>
+                    </div>
+                    {% endfor %}
+                    
+                </div>
+            </div>
+
+        </section>
+    </main>
+{% endblock body %}

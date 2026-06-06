@@ -1,0 +1,30 @@
+{% extends  "base.html" %}
+
+{% block body %}
+
+    <main>
+        <section class="blog_view_section">
+            <div class="stockex_heading">
+            </div>
+            <div class="blog_content">
+                <h2>{{blogs.blog_title}}</h2>
+                <div class="blog_img">
+                    <img src="/{{blogs.blog_img}}" alt="">
+                </div>
+                <div class="blog_info_1">
+                    <h3>{{blogs.blog_title}}</h3>
+                    <p>{{blogs.blog_info1}}</p>
+                </div>
+                <div class="blog_info_1">
+                    <h3>{{blogs.blog_info_title2}}</h3>
+                    <p>{{blogs.blog_info2}}</p>
+                </div>
+                <div class="blog_info_1">
+                    <h3>{{blogs.blog_info_title3}}</h3>
+                    <p>{{blogs.blog_info3}}</p>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+{% endblock body %}

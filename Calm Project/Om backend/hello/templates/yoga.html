@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+
+{% block body %}
+    <div id="home" class="back">
+        <div class="main-home">
+            <div class="inner-home">
+                <img src="/static/assets/images/for bg.png" alt="">
+            </div>
+
+            <div class="inner-home">
+                <div class="inner-content">
+                    <h1>Yoga class</h1>
+                    <p>Temporibus et ullam impedit odit accusantium, sapiente aut, cumque nihil rerum deserunt est hic
+                        nisi voluptas consequatur accusamus quibusdam voluptates culpa quisquam.</p>
+                    <a href="#">Register now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="our-classes">
+
+        <h1>our classes</h1>
+
+        <div class="main-class">
+            <div class="inner-class">
+                <img src="/static/assets/images/class1.png" alt="">
+                <div class="class-content">
+                    <h2>Mindyoga Class</h2>
+                    <p>Lt. At, illum veniam. Earum debitis asperiores voluptatem ut nemo harum voluptatibus</p>
+                    {% if yogaType %}
+                    <a href="/yogaClassPage/{{ yogaType.0.id }}/{{ first_yoga_video.id }}">register now</a>
+                    {% endif %}
+
+                    {% comment %} <a href="/yogaClassPage/{{yogaType.0.id}}/{{yogas.0.id}}">register now</a> {% endcomment %}
+                </div>
+            </div>
+
+            <div class="inner-class">
+                <img src="/static/assets/images/class1.png" alt="">
+                <div class="class-content">
+                    <h2>Bodyyoga class</h2>
+                    <p>Lt. At, illum veniam. Earum debitis asperiores voluptatem ut nemo harum voluptatibus</p>
+                    {% if yogaType %}
+                    <a href="/yogaClassPage/{{ yogaType.1.id }}/{{ first_yoga_video.id }}">register now</a>
+                    {% endif %}
+                </div>
+            </div>
+
+            <div class="inner-class">
+                <img src="/static/assets/images/class1.png" alt="">
+                <div class="class-content">
+                    <h2>Poweryoga class</h2>
+                    <p>Lt. At, illum veniam. Earum debitis asperiores voluptatem ut nemo harum voluptatibus</p>
+                    {% if yogaType %}
+                    <a href="/yogaClassPage/{{ yogaType.2.id }}/{{ first_yoga_video.id }}">register now</a>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="our-gallery">
+        <h1>gallery</h1>
+        <div class="main-gallery">
+            <div class="inner-gallery">
+                <img src="/static/assets/images/gallery1.jpg" alt="">
+            </div>
+
+            <div class="inner-gallery">
+                <img src="/static/assets/images/gallery2.jpg" alt="">
+            </div>
+
+            <div class="inner-gallery">
+                <img src="/static/assets/images/gallery3.jpg" alt="">
+            </div>
+
+            <div class="inner-gallery">
+                <img src="/static/assets/images/gallery4.jpg" alt="">
+            </div>
+
+            <div class="inner-gallery">
+                <img src="/static/assets/images/gallery5.jpg" alt="">
+            </div>
+
+            <div class="inner-gallery">
+                <img src="/static/assets/images/gallery6.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+{% endblock body %}
+

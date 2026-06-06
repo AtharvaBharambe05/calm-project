@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block body %}
+    <main>
+       <section class="game_view_section">
+        <div class="game_view">
+            {{game.game_code|safe}}
+        </div>
+       </section>
+    </main>
+{% endblock body %}
